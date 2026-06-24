@@ -1,0 +1,7 @@
+.venv/
+venv/
+--pycacha--/
+*.pyc
+.idea/
+.env
+
